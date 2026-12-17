@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-071242-CF30-LatinRectangleCountExpansionUpToOneFifth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "60d10fd02e981bad005a60f6e8356ed856079c0272924caba5aafeb3a9052af5",
+      "source": {
+        "revision": "b82a1504077f9c9ef7741794e306db2f6f649f5a",
+        "path": "README.md",
+        "sha256": "ab99860fab60b35237b628ee19aab56157f30c4821526339de57706b1738dd1b",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Conjecture A, printed p. 42 (PDF page 24), Theorem 6.5 clause. Formula and remainder in Theorem 6.5, printed p. 40 (PDF page 22).",
+        "prior_credit": "Godsil and McKay proved the five-term expansion for heights bounded by a fixed power of the width strictly below one and asked for the one-fifth range in Conjecture A. Their Theorem 1.1 gives the relative asymptotic in its original range, and Conjecture B asks for that relative asymptotic in wider sublinear ranges. Eric Li proved a quantitative count estimate in prescribed sublinear height ranges. Peter McCullagh gave a determinant approximation for permanents of moderate-deviation sequences of doubly stochastic matrices. Mineev and Devin, Theorem 1.6 and MainResults.latinRectangle_dense, give bounds in the range with a fixed positive proportion of missing rows. For the present one-fifth range, their latter bound controls the difference from the logarithm of the Godsil–McKay comparison uniformly. After taking out the base term in Theorem 6.5, expanding that comparison in the height-to-width ratio gives the highest-degree parts of the five stated coefficients. Its tail is bounded by the width times the seventh power of the ratio, and the lower-degree terms are bounded. At heights at least the six-sevenths power of the width, the tail bound absorbs the bounded terms. Dividing by the height times one less than the height gives the required remainder. The original Theorem 6.5 with a one-seventh power saving covers all smaller heights."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$ and a nonnegative integer $k$ with $5k\\le n$, let $L(k,n)$ count the labelled $k\\times n$ Latin rectangles on $n$ symbols. Each row is a permutation of the symbols, and the entries in each column are distinct. Write $[n;k]=n(n-1)\\cdots(n-k+1)$ for the descending factorial, with $[n;0]=1$. Define the five explicit terms in $\\ell(k,n)$ by\n\n$$\n\\begin{aligned}\nP(k,n)={}&\\frac{1}{4n}+\\frac{k-1}{6n^2}+\\frac{k^2-k-1}{8n^3}\\\\\n&+\\frac{12k^3-13k^2-13k-6}{120n^4}\\\\\n&+\\frac{15k^4-18k^3-18k^2-28k+47}{180n^5}.\n\\end{aligned}\n$$\n\nDo there exist a real constant $C>0$ and a natural number $N$ such that for every positive integer $n\\ge N$ and every nonnegative integer $k$ with $5k\\le n$, there is a real $r_{k,n}$ with $|r_{k,n}|\\le C k^5/n^6$ for which the following product formula holds?\n\n$$\nL(k,n)=(n!)^k\\left(\\frac{[n;k]}{n^k}\\right)^n\n\\exp\\bigl(k(k-1)(P(k,n)+r_{k,n})\\bigr).\n$$\n\nHere $\\ell(k,n)=P(k,n)+r_{k,n}$. For fixed $k$, re-expanding the product in powers of $1/n$ gives the following first two corrections, as displayed after Theorem 6.5.\n\n$$\n\\begin{aligned}\n\\frac{L(k,n)}{(n!)^k e^{-\\binom{k}{2}}}\n={}&1-\\frac{k(k-1)(k-2)}{6n}\\\\\n&+\\frac{k(k-1)^2(k-2)(k^2-2k-6)}{72n^2}+\\cdots.\n\\end{aligned}\n$$\n\nThis is the Theorem 6.5 clause of Conjecture A. Theorem 1.1 and Conjecture B concern the relative asymptotic in equation (3), in the original and conjectured sublinear height ranges, respectively.",
+          "title": "Godsil and McKay’s conjecture on the five-term exponential expansion of Latin rectangle counts for heights up to one fifth of the width",
+          "value": "The fixed proposition tests whether all five terms and their stated remainder control the count with one constant up to one fifth of the width."
+        },
+        "zh": {
+          "statement": "设 $n$ 为正整数，$k$ 为满足 $5k\\le n$ 的非负整数。令 $L(k,n)$ 为使用 $n$ 个符号的带标号 $k\\times n$ 拉丁矩形的个数。每一行都是这 $n$ 个符号的排列，每一列中的元素互不相同。记下降阶乘为 $[n;k]=n(n-1)\\cdots(n-k+1)$，并约定 $[n;0]=1$。将 $\\ell(k,n)$ 的五个显式项记为\n\n$$\n\\begin{aligned}\nP(k,n)={}&\\frac{1}{4n}+\\frac{k-1}{6n^2}+\\frac{k^2-k-1}{8n^3}\\\\\n&+\\frac{12k^3-13k^2-13k-6}{120n^4}\\\\\n&+\\frac{15k^4-18k^3-18k^2-28k+47}{180n^5}.\n\\end{aligned}\n$$\n\n是否存在实常数 $C>0$ 和自然数 $N$，使得对每个满足 $n\\ge N$ 的正整数 $n$ 和每个满足 $5k\\le n$ 的非负整数 $k$，都存在实数 $r_{k,n}$ 满足 $|r_{k,n}|\\le C k^5/n^6$，并使下列乘积公式成立？\n\n$$\nL(k,n)=(n!)^k\\left(\\frac{[n;k]}{n^k}\\right)^n\n\\exp\\bigl(k(k-1)(P(k,n)+r_{k,n})\\bigr).\n$$\n\n这里 $\\ell(k,n)=P(k,n)+r_{k,n}$。固定 $k$，将乘积按 $1/n$ 的幂重新展开，得到定理 6.5 之后列出的前两项修正。\n\n$$\n\\begin{aligned}\n\\frac{L(k,n)}{(n!)^k e^{-\\binom{k}{2}}}\n={}&1-\\frac{k(k-1)(k-2)}{6n}\\\\\n&+\\frac{k(k-1)^2(k-2)(k^2-2k-6)}{72n^2}+\\cdots.\n\\end{aligned}\n$$\n\n本题对应猜想 A 中推广定理 6.5 的分项。定理 1.1 和猜想 B 分别涉及式（3）在原有和猜想的次线性行数范围内的相对渐近式。",
+          "title": "Godsil 与 McKay 的拉丁矩形计数五项指数展开猜想（行数至多为列数的五分之一）",
+          "value": "固定命题检验计数展开的五个显式项及其余项界能否用同一个常数覆盖直至列数五分之一的行数范围。"
+        }
+      }
+    }
+  }
 }
